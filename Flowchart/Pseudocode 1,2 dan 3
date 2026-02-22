@@ -1,0 +1,111 @@
+SOAL 1
+ Algoritma Cek_Bilangan_Prima
+
+Deklarasi:
+    n      : integer
+    i      : integer
+    prima  : boolean
+
+Deskripsi:
+    Input n
+
+    Jika n <= 1 maka
+        Tampilkan "Bukan bilangan prima"
+        Selesai
+    EndIf
+
+    prima ← true
+
+    Untuk i ← 2 sampai n - 1 lakukan
+        Jika n mod i = 0 maka
+            prima ← false
+            Keluar dari perulangan
+        EndIf
+    EndFor
+
+    Jika prima = true maka
+        Tampilkan "Bilangan prima"
+    Else
+        Tampilkan "Bukan bilangan prima"
+    EndI Algoritma CekBilanganPrima
+
+Deklarasi:
+    n      : integer
+    i      : integer
+    prima  : boolean
+
+Deskripsi:
+    Input n
+
+    Jika n <= 1 maka
+        Tampilkan "Bukan bilangan prima"
+        Selesai
+    EndIf
+
+    prima ← true
+
+    Untuk i ← 2 sampai n - 1 lakukan
+        Jika n mod i = 0 maka
+            prima ← false
+            Keluar dari perulangan
+        EndIf
+    EndFor
+
+    Jika prima = true maka
+        Tampilkan "Bilangan prima"
+    Else
+        Tampilkan "Bukan bilangan prima"
+    EndI
+
+
+
+
+
+
+SOAL 2
+
+menentukan_jenis_akar_dari_suatu_persamaan_kuadrat.
+
+Input a, b, c
+
+D ← b*b - 4*a*c
+
+Jika D > 0 maka
+    Tampilkan "Akar real dan berlainan"
+Else jika D = 0 maka
+    Tampilkan "Akar real dan kembar"
+	endif
+Else
+    Tampilkan "Akar imajiner / tidak real / khayal"
+
+
+
+
+
+
+
+
+SOAL 3
+menghitung_nilai_faktorial_dari_suatu_bilangan
+
+Algoritma Hitung_Faktorial
+
+    n : integer
+    i : integer
+    faktorial : integer
+
+    Input n
+
+    Jika n < 0 maka
+        Output "Bilangan tidak valid"
+    Jika tidak maka
+        faktorial ← 1
+        i ← 1
+
+        Selama i ≤ n lakukan
+            faktorial ← faktorial * i
+            i ← i + 1
+        EndSelama
+
+        Output faktorial
+    Endif
